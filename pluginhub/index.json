@@ -8,6 +8,33 @@
   ],
   "plugins": [
     {
+      "id": "com.nerve.kurocat",
+      "order": 9,
+      "name": "KuroCat 桌宠",
+      "description": "开源打字小黑猫：跟着你的键盘敲击动爪子，2D/3D 可切换，毛色脸型斑点可自定义；AI 可通过 MCP 捏猫、换角色、同步编码状态。",
+      "version": "5.1.3",
+      "category": "desktop",
+      "kind": [
+        "app",
+        "pet"
+      ],
+      "trust": "L3",
+      "featured": false,
+      "publisher": "qianyiai",
+      "permissions": [],
+      "homepage": "https://github.com/qianyiai/KuroCat",
+      "install": {
+        "type": "release",
+        "owner": "13140983173",
+        "repo": "laji",
+        "tag": "kurocat-v5.1.3",
+        "asset": "kurocat-5.1.3-win-x64.zip",
+        "sha256": "c53f999b5c7afb3b46a69420236d93c0073dce862228c62cb06f6f9ce2314834"
+      },
+      "size": 2768132,
+      "updated": "2026-11-27"
+    },
+    {
       "id": "com.nerve.dsh-whale-pond",
       "name": "小鲸鱼壁纸（DSH）",
       "description": "把会游动的鲸鱼海铺在界面背后：鱼群、气泡、潮汐等 20 项效果实时可调。",
@@ -414,5 +441,5 @@
       "updated": "2026-11-14"
     }
   ],
-  "updated_at": "2026-11-18"
+  "updated_at": "2026-11-27"
 }
