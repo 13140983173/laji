@@ -126,8 +126,12 @@
         "owner": "13140983173",
         "repo": "laji",
         "tag": "laji-pet-v1.2.8",
-        "asset": "laji-pet-1.2.8-win-x64.zip",
-        "sha256": "e384cb70000a36c4697f5484ae38165ff78dfd1f2e3ed0f2b289213e477148de"
+        "assets": {
+          "win-x64": "laji-pet-1.2.8-win-x64.zip"
+        },
+        "assetSha256": {
+          "win-x64": "e384cb70000a36c4697f5484ae38165ff78dfd1f2e3ed0f2b289213e477148de"
+        }
       },
       "preview": {
         "videos": [
