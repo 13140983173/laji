@@ -127,10 +127,12 @@
         "repo": "laji",
         "tag": "laji-pet-v1.2.8",
         "assets": {
-          "win-x64": "laji-pet-1.2.8-win-x64.zip"
+          "win-x64": "laji-pet-1.2.8-win-x64.zip",
+          "mac-arm64": "laji-pet-1.2.8-mac-arm64.zip"
         },
         "assetSha256": {
-          "win-x64": "e384cb70000a36c4697f5484ae38165ff78dfd1f2e3ed0f2b289213e477148de"
+          "win-x64": "e384cb70000a36c4697f5484ae38165ff78dfd1f2e3ed0f2b289213e477148de",
+          "mac-arm64": "68daa621319cfeaa02db749c6afda47e804f9b335c3fa7bc8e596d009dbada17"
         }
       },
       "preview": {
