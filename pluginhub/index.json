@@ -128,7 +128,7 @@
         "tag": "laji-pet-v1.2.8",
         "assets": {
           "win-x64": "laji-pet-1.2.8-win-x64.zip",
-          "mac-arm64": "laji-pet-1.2.8-mac-arm64.zip"
+          "mac-arm64": "laji-pet-1.2.8-mac-arm64-r2.zip"
         },
         "assetSha256": {
           "win-x64": "e384cb70000a36c4697f5484ae38165ff78dfd1f2e3ed0f2b289213e477148de",
